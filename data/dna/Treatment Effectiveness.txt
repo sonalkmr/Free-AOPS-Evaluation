@@ -1,0 +1,40 @@
+Problem: Treatment Effectiveness
+Situation:
+	Current_State:
+		Stakeholders: <p>The Health Economics &amp; Outcomes Research (HEOR) team of a pharmaceutical company is responsible for conducting real world research for evaluating drug's performance</p>
+		Scenario: <p>Pharmaceutical company observed that their drug is at a lower drug formulary status compared to their competitors for majority of the payers</p>
+		Expectations: Team wants to conduct a thorough investigation to understand the factors affecting the drug's formulary status
+	Desired_Future_State:
+		Outcomes: The formulary status of the client's drug has improved leading to improved market access and increment in revenues
+		Actions: The team has prepared an action plan to help clients develop a value proposition for the consumers in order to prove that the drug is better than those offered by its competitors
+		Output: <p>The team has identified the key factors to help in proving the advantage of client's drug over its competitors, which in turn will help in getting better formulary status</p>
+Gap: Need to determine the factors that drivers affect in formulary status of a drug, identify market dynamics, payer policies, clinical efficacy, cost-effectiveness, and competitor influence.
+Hypothesis_Level_1: Increase in clinical effectiveness of the drug has a positive impact on the formulary status
+     Hypothesis_Level_1_1: Different mechanism of action of the drug compared to the competitors has a positive effect on formulary status
+          	End_Question_0: How the variation of mechanism of action of the drug compared to the competitors' affect the formulary status?
+          		Data_Sources_0: Patient Diagnosis Data
+     Hypothesis_Level_1_2: Higher efficiency of the drug compared to existing treatments leads to higher status in the formulary
+          	End_Question_0: How does duration of therapy affect the formulary status?
+          		Data_Sources_0: Patient Diagnosis Data
+          	End_Question_1: How does overall survival affects the formulary status?
+          		Data_Sources_1: Patient Diagnosis Data
+          	End_Question_2: How does the response to a treatment affects the formulary status?
+          		Data_Sources_2: Patient Diagnosis Data
+     Hypothesis_Level_1_3: Better quality of life for patients using the treatment improves the formulary status of the drug
+          	End_Question_0: How does the adverse events related to a treatment affect its formulary status?
+          		Data_Sources_0: Patient Diagnosis Data
+          	End_Question_1: How does psychological well being of the patients using the treatment affects the formulary status?
+          		Data_Sources_1: Patient Diagnosis Data
+     Hypothesis_Level_1_4: Higher adherence/ compliance to existing treatment improves formulary status
+          	End_Question_0: How the formulary status is affected by the rate of discontinuation or switching from the existing treatment?
+          		Data_Sources_0: Patient Diagnosis Data
+Hypothesis_Level_2: Increased cost effectiveness of the drug positively impacts the formulary status
+     Hypothesis_Level_2_1: Lesser financial impact of a drug on a patient helps improve the formulary status of the drug
+          	End_Question_0: How does cost affect the formulary status of a drug?
+          		Data_Sources_0: Patient Diagnosis Data
+          	End_Question_1: How does the cost-effectiveness of a drug relative to its competitors influence its inclusion in the formulary?
+          		Data_Sources_1: Pharmaceutical Sales Data
+     Hypothesis_Level_2_2: Efficient resource utilization by the patients on the treatment improves the formulary status
+          	End_Question_0: How does the healthcare resources utilization of the patient affects the formulary status?
+          		Data_Sources_0: Patient Diagnosis Data
+

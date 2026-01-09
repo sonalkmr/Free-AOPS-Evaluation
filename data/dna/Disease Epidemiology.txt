@@ -1,0 +1,63 @@
+Problem: Disease Epidemiology
+===============================================
+Situation:
+	Current_State:
+		Stakeholders: <p>The team of a pharmaceutical company is responsible for conducting real world research for evaluating how often diseases occur in different groups of people and why</p>
+		Scenario: <p>The recent report states that more high-quality research is needed to provide valid and reliable ways to manage public health emergency in both the short- and long-term</p>
+		Expectations: <p>Team wants to conduct a thorough investigation to understand the potential factors affecting the research of various diseases</p>
+	Desired_Future_State:
+		Outcomes: <p>The overall quality of the research of various diseases has continued to be a blockbuster</p>
+		Actions: <p>The team has developed an action plan to improve the research quality levels </p>
+		Output: <p>The team has identified the potential areas to focus on and hence have captured various factors responsible for affecting the research of various diseases</p>
+Gap: Need to identify the factors that are affecting the research rate of various diseases.
+
+===============================================
+
+Hypothesis_Level_1: Patients characteristics influences the disease's research
+     Hypothesis_Level_1_1: Patient's/physicians' demographic attributes affects the disease's occurence
+          	End_Question_0: How does the switching rates vary across patient pools of different races?
+          		Data_Sources_0: Patient Demographics
+          	End_Question_1: How does the switching rates vary across patient pools of different region?
+          		Data_Sources_1: Patient Demographics
+          	End_Question_2: How does the switching rates vary across patient pools of different age brackets?
+          		Data_Sources_2: Medication Data
+          	End_Question_3: How does the switching rates vary across patient pools of different income levels?
+          		Data_Sources_3: Medication Data
+          	End_Question_4: How does the switching rates vary across gender?
+          		Data_Sources_4: Patient Demographics
+     Hypothesis_Level_1_2: Patients' medical condition effects the disease's research
+          	End_Question_0: How does presence of comorbidities influences treatment pattern?
+          		Data_Sources_0: Patient Diagnosis
+          	End_Question_1: What is the median number of co-morbidity experienced by the patients?
+          		Data_Sources_1: Patient Diagnosis
+          	End_Question_2: Does new medical complications(like getting pregnant, undergoing surgery, etc.) affect the treatment patterns?
+          		Data_Sources_2: Patient Diagnosis
+          	End_Question_3: How does patients' deteriorating health influence treatment pattern?
+          		Data_Sources_3: Patient Diagnosis
+     Hypothesis_Level_1_3: Patients'/physicians' personal choices affect the research rates
+          Hypothesis_Level_1_3_1: Patient's choice for the drug  influences research rate
+               	End_Question_0: How does patients' medical history influence research rate ?
+               		Data_Sources_0: Patient Diagnosis Data
+               	End_Question_1: How does patients belief in alternative medicine influences his research rate?
+               		Data_Sources_1: Questionnaire Data
+     Hypothesis_Level_1_4: Patients' level of commitment to medical adherence influences research rate
+          Hypothesis_Level_1_4_1: High medical possession rates (MPR) during treatment positively impacts research rate
+               	End_Question_0: How does regular refill of drugs influence research rate?
+               		Data_Sources_0: Medication Data
+          Hypothesis_Level_1_4_2: High proportion of days covered (PDC) during treatment positively impacts the research rate
+               	End_Question_0: How does the number of days prescribed for the treatment influence research rate?
+               		Data_Sources_0: Patient Demographics
+Hypothesis_Level_2: Drug related outcomes influence research rate
+     Hypothesis_Level_2_1: Adverse events post drug intake positively influence the research rate
+          	End_Question_0: How does severity of adverse events reported effects research rate?
+          		Data_Sources_0: Patient Diagnosis
+          	End_Question_1: Are the number of adverse events higher when compared to competitor drug?
+          		Data_Sources_1: Medication Data
+          	End_Question_2: Is adverse event caused by the drug reducing the quality of life?
+          		Data_Sources_2: Patient Diagnosis
+          	End_Question_3: How does the cost burden on patients due to onset of adverse events affect the treatment pattern?
+          		Data_Sources_3: Patient Diagnosis
+     Hypothesis_Level_2_2: The mechanism of Action of the drug effects the research rate.
+          	End_Question_0: What is the frequency at which patients develop resistance to the drug compared to drugs with a different mechanism of action?
+          		Data_Sources_0: Patient Diagnosis
+

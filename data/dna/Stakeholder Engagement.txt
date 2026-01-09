@@ -1,0 +1,76 @@
+Problem: Stakeholder Engagement
+===============================================
+
+Situation:
+	Current_State:
+		Stakeholders: <span style="background-color: rgb(255, 255, 255); color: rgb(77, 81, 86);">The client does not have an optimized Stakeholder Engagement system in place</span>
+		Scenario: <p><span style="color: rgb(77, 81, 86); background-color: rgb(255, 255, 255);">There is a need to identify the various parameters that can help optimize the process of Stakeholder Engagement</span></p>
+		Expectations: <p>The client would like a comprehensive data-driven framework <span style="color: rgb(77, 81, 86); background-color: rgb(255, 255, 255);">for the optimization of Stakeholder Engagement</span></p>
+	Desired_Future_State:
+		Outcomes: <span style="color: rgb(0, 0, 0);">The client team is successfully able to optimize various practices in </span><span style="color: rgb(77, 81, 86); background-color: rgb(255, 255, 255);">Stakeholder Engagement</span>
+		Actions: <p>The team <span style="color: black;">is using the data driven approach for optimization of the processe</span></p>
+		Output: The team has identified various parameters which are<span style="background-color: rgb(255, 255, 255); color: rgb(28, 31, 38);"> key to optimization of various Stakeholder Engagement</span>
+Gap: Need to identify the factors/parameters that can help in optimizing Stakeholder Engagement
+===============================================
+
+Hypothesis_Level_1: Prioritizing stakeholder relevance can optimize stakeholder engagement
+     Hypothesis_Level_1_1: Mapping the power of stakeholders will help in prioritizing them
+          	End_Question_0: Does mapping the power helps in prioritizing the stakeholders?
+          		
+     Hypothesis_Level_1_2: Mapping the interest of stakeholders will help in prioritizing them
+          	End_Question_0: Does mapping the interest helps in prioritizing the stakeholders?
+          		
+     Hypothesis_Level_1_3: Assessing the current level of engagement of the stakeholder helps in prioritize them
+          	End_Question_0: Does rating the stakeholder based on receptiveness and support help in prioritizing them?
+          		
+     Hypothesis_Level_1_4: Determining the cost of engagement helps in prioritizing stakeholders
+          	End_Question_0: Does higher cost of engagement imply higher priority?
+          		
+Hypothesis_Level_2: Establishing communication strategy for each stakeholder group can optimize the engagement
+     Hypothesis_Level_2_1: Taking regular inputs from the stakeholders gives an idea about the stakeholders' attitude
+          	End_Question_0: Does regularly taking feedbacks from the stakeholder enhance the relationship with them?
+          		
+
+     Hypothesis_Level_2_2: Addressing the needs and concerns of stakeholders improves the engagement
+          	End_Question_0: Does addressing the needs and concerns of the stakeholders improve the relationship with them?
+          		
+     Hypothesis_Level_2_3: Conducting regular reviews of strategy improves efficiency in communication
+          	End_Question_0: Does collaborating with stakeholders improve efficiency in communication?
+          		
+Hypothesis_Level_3: Establishing an action plan can optimize stakeholder engagement
+     Hypothesis_Level_3_1: Choosing a better project management tool will build a foundation for a long term action plan
+          	End_Question_0: Does choosing a better project management tool optimize the engagement?
+          		
+     Hypothesis_Level_3_2: Keeping the stakeholder informed about the changes in the project in a timely manner improves the engagement
+          	End_Question_0: Does sending reports to the stakeholders about the changes improve the engagement
+          		
+
+===============================================
+Test_0_1: Assess the relationship between the power of a stakeholder and the position in the priority list
+          			DIPP_0_1: Descriptive
+          		Data_Sources_0: Nielsen Data
+Test_0_1: Assess the relationship between the interest of stakeholder and position in the priority list
+          			DIPP_0_1: Descriptive
+          		Data_Sources_0: Nielsen Data
+Test_0_1: Check if the stakeholders' responses and support increase if their involvement in the project
+          			DIPP_0_1: Descriptive
+          		Data_Sources_0: Feedback Data
+Test_0_1: Check if the cost of engagement has a correlation with the stakeholder's involvement in the project
+          			DIPP_0_1: Descriptive
+          		Data_Sources_0: Financial Data
+Test_0_1: Compare the number of feedbacks received for various time periods
+          			DIPP_0_1: Descriptive
+          		Data_Sources_0: Feedback Data
+Test_0_1: Check if the number of positive feedbacks increases with an increase in the support provided
+          			DIPP_0_1: Descriptive
+          		Data_Sources_0: Feedback Data
+Test_0_1: Compare the responses received from stakeholders before and after collaborations
+          			DIPP_0_1: Descriptive
+          		Data_Sources_0: Feedback Data
+Test_0_1: Check if there is an increase in responses from stakeholders when using different project management tool
+          			DIPP_0_1: Descriptive
+          		Data_Sources_0: Organization Data
+Test_0_1: Compare the number of responses for each report being shared with the stakeholder
+          			DIPP_0_1: Descriptive
+          		Data_Sources_0: Financial Data
+===============================================

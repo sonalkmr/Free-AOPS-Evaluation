@@ -1,0 +1,93 @@
+Problem: Support Services - Anomaly Detection
+===============================================
+
+Situation:
+	Current_State:
+		Stakeholders: <p>The client is the managed services team of a technology retail giant, responsible for managing the client infrastructure and its operations</p>
+		Scenario: <p>The team has identified short burst of ServiceNow tickets from the auto monitoring system that essentially are false, automatically created, with wrong configurations </p>
+		Expectations: <p>The team is expecting to build a predictive model for detecting these anomalous tickets at the earliest and alert about it to the staff to minimize the time and effort</p>
+	Desired_Future_State:
+		Outcomes: <p>The team was able to detect the anomalous tickets at the earliest and alert the support staff there by reducing the overall volume of tickets by x%.</p>
+		Actions: <p>The ML predictive model was deployed at the client's environment to detect the anomalous event and alert the support staff</p>
+		Output: <p>The team was able to detect the anomalous event at the earliest for various customers and send alerts</p>
+===============================================
+
+Musearch:
+		Musearch_Term_0: Isolation Forest
+				Musearch_Synthesis: Isolation Forest is an unsupervised machine learning algorithm for anomaly detection. As the name implies, Isolation Forest is an ensemble method (similar to random forest). In other words, it use the average of the predictions by several decision trees when assigning the final anomaly score to a given data point. Unlike other anomaly detection algorithms, which first define what’s “normal” and then report anything else as anomalous, Isolation Forest attempts to isolate anomalous data points from the get go.
+				Musearch_Tags:
+					Tag_0: anomaly-detection
+					Tag_1: isolation-forest
+		Musearch_Term_1: Isolation Forest
+				Musearch_Synthesis: Isolation Forest is an unsupervised machine learning algorithm for anomaly detection. As the name implies, Isolation Forest is an ensemble method (similar to random forest). In other words, it use the average of the predictions by several decision trees when assigning the final anomaly score to a given data point. Unlike other anomaly detection algorithms, which first define what’s “normal” and then report anything else as anomalous, Isolation Forest attempts to isolate anomalous data points from the get go.
+				Musearch_Tags:
+					Tag_0: anomaly-detection
+					Tag_1: isolation-forest
+		Musearch_Term_2: Isolation Forest
+				Musearch_Synthesis: Isolation Forest is an unsupervised machine learning algorithm for anomaly detection. As the name implies, Isolation Forest is an ensemble method (similar to random forest). In other words, it use the average of the predictions by several decision trees when assigning the final anomaly score to a given data point. Unlike other anomaly detection algorithms, which first define what’s “normal” and then report anything else as anomalous, Isolation Forest attempts to isolate anomalous data points from the get go.
+				Musearch_Tags:
+					Tag_0: anomaly-detection
+					Tag_1: isolation-forest
+		Musearch_Term_3: Anomaly detection
+				Musearch_Synthesis: A change within a data pattern, an outlier, or an event that falls outside of a standard trend. A deviation from something expected or something that doesn’t conform to expectations.An anomaly, or an outlier in a pattern, can be indicative of something that falls outside of the norm or something that is possibly not right
+				Musearch_Tags:
+					Tag_0: anomaly-detection
+					Tag_1: technology
+
+Gap: The anomalous event of tickets needs to be detected at the earliest.The detected anomalous tickets needs to be alerted to the support staff so as to avoid redundant time and effort spent them.
+===============================================
+
+Hypothesis_Level_1: Auto-ticketing type is the contact type generating false positives.
+     Hypothesis_Level_1_1: False positives primarily occur through automated systems
+          	End_Question_0: Are false-positive tickets mainly coming from system-generated tickets rather than human submissions?
+          		Data_Sources: Ticketingsystemlogs
+          	End_Question_1: What percentage of auto-generated tickets is flagged as false positives?
+          		Data_Sources: Ticket Anomaly Detection Logs
+     Hypothesis_Level_1_2: Certain categories of auto-tickets have a higher rate of false positives
+          	End_Question_0: Which specific auto-ticket categories generate the most false positives?
+          		Data_Sources: Ticket Category Records
+          	End_Question_1: Are false positives more frequent in certain customer segments or product areas?
+          		Test_1_1: Analyze false-positive tickets and classify them by source (system-generated or human) to identify the major contributor
+          			DIPP_1_1: Inquisitive
+          		Data_Sources: Customer Segmentation
+Hypothesis_Level_2: 80% of the tickets during the anomalous event are generate within first 5 minutes of start of the anomaly.
+     Hypothesis_Level_2_1: Anomalous events cause rapid surges in ticket generation within the first few minutes
+          	End_Question_0: Does the rate of ticket generation significantly spike in the first 5 minutes of anomalies
+          	End_Question_1: How does the ticket generation rate compare before and after the 5-minute mark?
+          		Data_Sources: Ticket Event Timeline
+     Hypothesis_Level_2_2: The majority of false-positive tickets are generated within the first 5 minutes
+          	End_Question_0: Are most false-positive tickets created within the first 5 minutes of the anomalous event?
+          		Data_Sources: False Positive Rate
+          	End_Question_1: What is the correlation between ticket volume and the start of anomalies?
+          		Data_Sources: Ticket Event Timeline
+Hypothesis_Level_3: Anomalous event occurs due the manual error by the staff members or customer.
+     Hypothesis_Level_3_1: Staff errors are the primary contributors to anomalous tickets
+          	End_Question_0: What percentage of anomalous tickets is directly linked to manual input errors by staff?
+          		Data_Sources: Error Reports
+          	End_Question_1: Which staff roles are more prone to generating anomalous tickets?
+          		Data_Sources: Employee Role Logs
+     Hypothesis_Level_3_2: Customer input errors lead to a significant number of anomalous tickets
+          	End_Question_0: What proportion of anomalous tickets are due to incorrect inputs from customers?
+          	End_Question_1: Are customers from specific segments more likely to submit tickets with errors?
+          		Data_Sources: Customer Segmentation Data
+Hypothesis_Level_4: Early detection of anomalous events has direct impact on the Mean time to respond (MTTR).
+     Hypothesis_Level_4_1: Early detection reduces the MTTR for anomalous tickets
+          	End_Question_0: Does early anomaly detection correlate with a shorter MTTR for tickets?
+          		Data_Sources: Response Logs
+          	End_Question_1: How does the MTTR vary between early-detected anomalies and delayed detections?
+          		Data_Sources: Mttr Records
+     Hypothesis_Level_4_2: Reducing MTTR during anomalous events leads to lower operational costs
+          	End_Question_0: What is the relationship between MTTR reduction and overall cost savings during anomalous events?
+          		Data_Sources: Cost Analysis Reports
+          	End_Question_1: Does reducing MTTR improve customer satisfaction and ticket resolution times?
+          		Data_Sources: Customer Feedback
+===============================================
+Test_0_1: Measure and analyze ticket generation rates in the first 5 minutes following anomalies to detect significant spikes
+          			Techniques_0_1: Supervised Learning Techniques, Regression Methods, Panel Regression Methods, Auto ML Regression Methods, Binary Classification Methods, Multi-Class Classification Methods, Forecasting Methods, Vector Auto Regression, Causality, Bayesian Methods, Feature Selection Methods
+          			DIPP_0_1: Predictive
+          		Data_Sources: Ticket Generation Logs
+Test_0_1: Classify anomalous tickets and estimate the proportion that is attributable to incorrect customer inputs
+          			Techniques_0_1: Unsupervised Learning Techniques, Segmentation Methods, Hierarchical Voronoi Tessellations
+          			DIPP_0_1: Descriptive
+          		Data_Sources: Customer Service Logs
+===============================================

@@ -1,0 +1,117 @@
+Problem: Customer Segmentation Enhancement
+===============================================
+
+Situation:
+	Current_State:
+		Stakeholders: <p>The Consumer Insights Team collaborates with Digital Marketing and Sales, but roles are unclear, and no one is accountable. Employees from other teams sometimes get involved without defined roles.</p>
+		Scenario: <p>The team explored segmentation using customer data and renovation details. Privacy risks exist, and ownership is unclear despite leadership discussions.</p>
+		Expectations: <p>The team is experimenting with segmentation models using competitor sales and renovation data without aligning with business goals.</p>
+	Desired_Future_State:
+		Outcomes: <p>The team assumes insights may improve sales but lacks defined success metrics or timelines.</p>
+		Actions: <p>No framework exists; insights are tested without oversight, risking data misuse.</p>
+		Output: <p>Data from vendors and internal systems is used without consent or governance. Sensitive customer details are shared informally.</p>
+Gap: The team suspects unknown factors affect segmentation but hasn’t identified them. Random ideas are casually shared without validation.
+===============================================
+
+Hypothesis_Level_1: Things about customers and segmentation, or maybe not.
+     Hypothesis_Level_1_1: Customers exist, and they might do stuff that matters, or maybe it doesn’t.
+          Hypothesis_Level_1_1_1: Some people like food, others don’t. This could mean something, or maybe it doesn’t.
+               	End_Question_0: Do customers exist, and do they do things that may or may not matter?
+               		
+          Hypothesis_Level_1_1_2: People sometimes buy things. That could be a thing, or it could not be a thing.
+               	End_Question_0: Does the number of times someone blinks while using a product affect segmentation?
+               	
+               	End_Question_1: Do people like spending money, or do they prefer free things?
+               		
+          Hypothesis_Level_1_1_3: If you walk into a store, you're in the store. If you buy online, you're online. This is deep
+               	End_Question_0: If customers are online, are they on the internet? And if they are in a store, are they inside?
+               		
+          Hypothesis_Level_1_1_4: Some people believe in things, and others don’t. This is a fact. Maybe segmentation cares. Maybe not.
+               	End_Question_0: Do customers’ favorite colors and star signs predict whether they recycle?
+               		
+          Hypothesis_Level_1_1_5: People have personalities, unless they don’t. This could be useful, but I forgot why.
+               	End_Question_0: If someone changes their hairstyle, does that mean they’ll buy more expensive things?
+               		
+     Hypothesis_Level_1_2: The world has places. Places have things. Segmentation is a thing. Coincidence
+          	End_Question_0: Does the weather in Antarctica influence how much milk people buy in Texas?
+          		
+Hypothesis_Level_2: Things About Products and Segmentation (Maybe, Maybe Not?)
+     Hypothesis_Level_2_1: Products are objects that might or might not do something.
+          Hypothesis_Level_2_1_1: Expensive stuff costs more than cheap stuff. This is deep.
+               	End_Question_0: If a product has a price, does that mean it costs money?
+               		
+          Hypothesis_Level_2_1_2: Different products exist, and some are not the same as others.
+               	End_Question_0: Are some products different from other products, or are all products the same?
+               		
+     Hypothesis_Level_2_2: Companies have goals, but do they matter? Who knows.
+          	End_Question_0: If a company wants things, do customers also want things? Or not?
+          		
+Hypothesis_Level_3: External factors might (or might not) influence customer segmentation outcomes, but no one’s really sure. The team thinks it's probably not worth looking into unless they’re asked.
+     Hypothesis_Level_3_1: Competitors and their products may or may not affect customer segmentation.
+          Hypothesis_Level_3_1_1: The number of competitors in an area impacts customer segmentation.
+               	End_Question_0: Does the number of competitors in the market impact customer segmentation?
+               		
+          Hypothesis_Level_3_1_2: New competitors in an area impact customer segmentation.
+               	End_Question_0: Do new entrants and their products impact customer segmentation?
+               		
+     Hypothesis_Level_3_2: Social trends might influence customer segmentation.
+          	End_Question_0: Do social trends on various multimedia sites affect customer segmentation?
+          		
+
+===============================================
+Test_0_1: Explore how customer needs
+               			Techniques_0_1: Data Preparation, Data Quality, Data Wrangling, Exploratory Data Analysis, Segmentation Methods
+               			DIPP_0_1: Inquisitive
+               		Data_Sources_0: Random Opinions
+Test_0_1: Forecast based on product usage frequency.
+               			Techniques_0_1: Regression Methods,Forecasting Methods
+               			DIPP_0_1: Predictive
+               		Data_Sources_0: Spreadsheet
+Test_1_1: Identify within customer.
+               			Techniques_1_1: Exploratory Data Analysis,Segmentation Methods
+               			DIPP_1_1: Inquisitive
+               		Data_Sources_1: Random Sales Receipts
+Test_0_1: Analyze customer based on preferred purchase.
+               			Techniques_0_1: Exploratory Data Analysis,Segmentation Methods
+               			DIPP_0_1: Descriptive
+               		Data_Sources_0: Website
+Test_0_1: Explore how customer affect segmentation.
+               			Techniques_0_1: Unsupervised Text Analysis
+               			DIPP_0_1: Inquisitive
+               		Data_Sources_0: Horoscope Blogs
+Test_0_1: Predict how changes in affect customer segmentation.
+               			Techniques_0_1: Regression Methods
+               			DIPP_0_1: Predictive
+               		Data_Sources_0: Fashion Magazines
+Test_0_1: Analyze geographic that influence.
+          			Techniques_0_1: Exploratory Data Analysis,Segmentation Methods
+          			DIPP_0_1: Descriptive
+          		Data_Sources_0: Weather App
+Test_0_1: Predict based on price sensitivity
+               			Techniques_0_1: Regression Methods
+               			DIPP_0_1: Predictive
+               		Data_Sources_0: Crumpled Receipt
+Test_0_1: Analyze how different influence customer segments.
+               			Techniques_0_1: Exploratory Data Analysis,Segmentation Methods
+               			DIPP_0_1: Descriptive
+               		Data_Sources_0: Grocery List
+Test_0_1: Examine between company goals and customer segmentation.
+          			Techniques_0_1: Exploratory Data Analysis
+          			DIPP_0_1: Inquisitive
+          		Data_Sources_0: Strategic Breakroom
+Test_0_1: Investigate how presence affects segmentation.
+               			Techniques_0_1: Exploratory Data Analysis
+               			DIPP_0_1: Inquisitive
+               		Data_Sources_0: Market Guess
+Test_0_1: Explore the impact of new on customer.
+               			Techniques_0_1: Exploratory Data Analysis
+               			DIPP_0_1: Inquisitive
+               		Data_Sources_0: Market Guess
+Test_0_1: Explore trends shape customer segments.
+          			Techniques_0_1: Unsupervised Text Analysis
+          			DIPP_0_1: Inquisitive
+          		Data_Sources_0: Inventory Data
+
+===============================================
+
+

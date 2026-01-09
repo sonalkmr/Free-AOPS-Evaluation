@@ -1,0 +1,22 @@
+streamlit==1.32.2
+
+# LangChain core
+langchain==0.1.16
+langchain-core==0.1.52
+langchain-community==0.0.32
+
+# Local embeddings
+sentence-transformers==2.5.1
+
+# Vector DB
+chromadb==0.4.24
+
+# Local LLM
+ollama==0.1.7
+
+# Utils
+python-dotenv
+nltk
+tiktoken
+pypdf
+python-pptx
