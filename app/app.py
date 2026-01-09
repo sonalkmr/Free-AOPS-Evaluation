@@ -1,73 +1,92 @@
-import os
+# app/app.py
 import streamlit as st
-from dotenv import load_dotenv
+from langchain.chains import ConversationalRetrievalChain
 
-from langchain_community.embeddings import HuggingFaceEmbeddings
-from langchain_community.vectorstores import Chroma
-from langchain_community.llms import Ollama
-from langchain.text_splitter import RecursiveCharacterTextSplitter
-from langchain.chains import RetrievalQA
-from langchain.schema import Document
+from embeddings import get_embeddings
+from llm import get_llm
+from utils import load_ppts, chunk_documents, create_vectorstore
+from dna_assessment import run_dna_quality_assessment
 
-load_dotenv()
 
-CHROMA_DB_DIR = "data/chroma"
+PPT_FOLDER = "data/ppts"
 
 st.set_page_config(page_title="Free AOPS Evaluation", layout="wide")
+
 st.title("📄 PPT Document Chatbot (FREE / LOCAL MODE)")
 
-# -------- Embeddings (FREE) --------
-embeddings = HuggingFaceEmbeddings(
-    model_name="sentence-transformers/all-MiniLM-L6-v2"
-)
+tab1, tab2 = st.tabs(["PPT Chatbot", "DNA Quality Assessment"])
 
-# -------- Local LLM (Ollama) --------
-llm = Ollama(
-    model="llama3",
-    temperature=0
-)
-
-# -------- Upload PPT / Text --------
-uploaded_files = st.file_uploader(
-    "Upload PPT or Text files",
+with tab1:
+    # ⬇️ MOVE YOUR EXISTING PPT CHATBOT UI HERE (no logic changes)
+    uploaded_files = st.file_uploader(
+    "📂 Upload PPT files",
+    type=["pptx"],
     accept_multiple_files=True
 )
 
-def process_files(files):
-    docs = []
-    for f in files:
-        text = f.read().decode("utf-8", errors="ignore")
-        docs.append(Document(page_content=text))
-    return docs
 
-if uploaded_files:
-    docs = process_files(uploaded_files)
 
-    splitter = RecursiveCharacterTextSplitter(
-        chunk_size=800,
-        chunk_overlap=150
-    )
-    chunks = splitter.split_documents(docs)
+with tab2:
+    st.subheader("🧬 DNA Quality Assessment (Phase-2)")
 
-    vectordb = Chroma.from_documents(
-        documents=chunks,
-        embedding=embeddings,
-        persist_directory=CHROMA_DB_DIR
+    dna_text = st.text_area(
+        "Paste DNA / scientific content here",
+        height=300
     )
 
-    retriever = vectordb.as_retriever()
+    if st.button("Evaluate DNA Quality"):
+        if not dna_text.strip():
+            st.warning("Please paste some content to evaluate.")
+        else:
+            llm = get_llm()
+            result = run_dna_quality_assessment(dna_text, llm)
+            st.write(result)
 
-    qa = RetrievalQA.from_chain_type(
-        llm=llm,
-        retriever=retriever,
-        return_source_documents=True
-    )
 
-    st.success("Documents indexed successfully!")
 
-    query = st.text_input("Ask a question from your documents")
+# Session state
+if "chat_history" not in st.session_state:
+    st.session_state.chat_history = []
+
+if "chain" not in st.session_state:
+    st.session_state.chain = None
+
+
+with st.sidebar:
+    st.header("Configuration")
+    if st.button("Process PPT Files"):
+        with st.spinner("Processing PPTs..."):
+            docs = load_ppts(PPT_FOLDER)
+            chunks = chunk_documents(docs)
+
+            embeddings = get_embeddings()
+            vectorstore = create_vectorstore(chunks, embeddings)
+
+            llm = get_llm()
+            st.session_state.chain = ConversationalRetrievalChain.from_llm(
+                llm=llm,
+                retriever=vectorstore.as_retriever()
+            )
+
+        st.success("PPTs processed successfully!")
+
+
+# Chat UI
+if st.session_state.chain:
+    query = st.chat_input("Ask a question about the PPTs")
 
     if query:
-        result = qa(query)
-        st.write("### Answer")
-        st.write(result["result"])
+        result = st.session_state.chain({
+            "question": query,
+            "chat_history": st.session_state.chat_history
+        })
+
+        st.session_state.chat_history.append(
+            (query, result["answer"])
+        )
+
+        for q, a in st.session_state.chat_history:
+            st.markdown(f"**You:** {q}")
+            st.markdown(f"**Assistant:** {a}")
+else:
+    st.info("👈 Upload PPTs and click 'Process PPT Files' to start.")

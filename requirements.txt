@@ -20,3 +20,4 @@ nltk
 tiktoken
 pypdf
 python-pptx
+unstructured[pptx]
